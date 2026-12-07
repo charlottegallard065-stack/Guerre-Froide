@@ -1,0 +1,762 @@
+/* STYLE GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #eee7dc;
+    color: #202020;
+}
+
+/* EN-TÊTE */
+
+header {
+    background-color: #101820;
+    color: white;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 32px;
+    margin: 0;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    text-decoration: none;
+    margin: 0;
+    line-height: 1.5;
+    padding: 5px 0;
+}
+
+nav a img {
+    width: 22px;
+    height: 22px;
+    display: block;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+nav a:hover {
+    color: #c0392b;
+}
+/* GRANDE BANNIERE */
+
+.hero {
+    background: linear-gradient(
+        90deg,
+        #172b42,
+        #161616,
+        #7b211b
+    );
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin: 10px;
+}
+/*SOMMAIRE*/
+.sommaire {
+    background-color: #f5f3ed;
+    border-left: 4px solid #263d65;
+    padding: 20px 25px;
+    margin: 30px auto;
+    border-radius: 8px;
+    max-width: 800px;
+}
+
+.sommaire h2 {
+    color: #263d65;
+    margin-bottom: 15px;
+    scroll-margin-top: 200px;
+}
+
+.sommaire ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.sommaire li {
+    margin: 10px 0;
+}
+
+.sommaire a {
+    color: #263d65;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.sommaire a:hover {
+    color: #b33b43;
+    text-decoration: underline;
+}
+
+/* PRESENTATION */
+
+.presentation {
+    padding: 50px;
+    font-family: Georgia, serif;
+    background-color: #e8dece;
+    margin: 25px;
+    border-radius: 8px;
+}
+
+.presentation h2 {
+    margin-bottom: 20px;
+    color: #a52a20;
+}
+
+.presentation p {
+    line-height: 1.8;
+    font-size: 18px;
+    text-align: justify;
+    line-height: 1;
+}
+
+/*Pied de page*/
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    background-color: #1c2738;
+    color: white;
+    padding: 25px 35px;
+    gap: 18px;
+}
+
+/* Logo et titre Pied de page */
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.footer-logo h2 {
+    font-size: 19px;
+    margin: 0;
+    color: white;
+}
+
+.globe {
+    width: 32px;
+    height: 32px;
+    fill: none;
+    stroke: white;
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+
+/* Onglets de navigation Pied de page */
+.footer-nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border-left: 1px solid #8290a3;
+    padding-left: 15px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.footer-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+    color: #9db9df;
+}
+
+/* Description à droite Pied de page */
+.footer-description {
+    border-left: 1px solid #8290a3;
+    padding-left: 20px;
+    max-width: 190px;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #c5ccd6;
+    margin: 0 0 0 auto;
+    flex-shrink: 0;
+}
+
+/* BANDEAU PRINCIPAL */
+.bandeau {
+    background-color: #101d32;
+    color: white;
+    padding: 45px 30px;
+    text-align: center;
+}
+
+/* TITRE */
+.bandeau-texte h1 {
+    font-size: 45px;
+    letter-spacing: 4px;
+    margin: 15px 0;
+}
+
+.surtitre {
+    color: #d5a85c;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+/* TEXTE */
+.bandeau-texte p {
+    font-size: 18px;
+}
+
+/* BOUTON */
+.bouton {
+    display: inline-block;
+    background-color: #a52a2a;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+.bouton:hover {
+    background-color: #c13b3b;
+}
+
+/* IMAGE KENNEDY ET KHROUCHTCHEV */
+.image-opposition {
+    max-width: 950px;
+    margin: 35px auto 0;
+}
+
+.image-opposition img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 3px solid #d5a85c;
+    border-radius: 5px;
+}
+
+/* PHOTOS DE LA PAGE HISTOIRE */
+.images-déstruction {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.images-déstruction img {
+    width: 270px;
+    height: 200px;
+    object-fit: cover;
+}
+.images-déstruction .legende {
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    font-style: italic;
+    color: #555;
+    margin-top: 10px;
+    line-height: 1;
+}
+
+.images-capitalisme {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.images-capitalisme img {
+    width: 270px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.images-Karl {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.images-Karl img {
+    width: 270px;
+    height: 260px;
+    object-fit: cover;
+}
+
+/*Photo communisme*/
+.photo-communisme {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin: 30px auto;
+    width: fit-content;
+}
+
+.photo-communisme img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.photo-communisme .legende {
+    width: 250px;
+    font-size: 13px;
+    font-style: italic;
+    color: #555;
+    margin: 0;
+    text-align: left;
+    text-align: justify;
+}
+
+/*Photo séparation Europe en deux*/
+.photo-polarisation {
+    max-width: 512px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.photo-polarisation img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    border: 3px solid #d5a85c;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.photo-polarisation .legende {
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    font-style: italic;
+    color: #555;
+    margin-top: 10px;
+    line-height: 4;
+}
+.photo-truman {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-truman img {
+    width: 320px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.photo-allemagne {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-allemagne img {
+    width: 270px;
+    height: 270px;
+    object-fit: cover;
+}
+
+.photo-berlin {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-berlin img {
+    width: 270px;
+    height: 200px;
+    object-fit: cover;
+}
+.photo-berlin .legende {
+    width: 100%;
+    text-align: center;
+    font-size: 17px !important;
+    font-style: italic;
+    color: #555;
+    margin-top: 10px;
+    line-height: 1;
+}
+
+.photo-nucléaire {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-nucléaire img {
+    width: 320px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.ensemble {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    margin: 30px auto;
+}
+
+.conquête {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 250px;
+}
+
+.conquête img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.conquête .legende {
+    text-align: center;
+    font-size: 13px;
+    font-style: italic;
+    color: #555;
+    margin-top: 5px;
+    line-height: 1;
+    width: 100%;
+}
+
+.ensemble2 {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    margin: 30px auto;
+}
+
+.guerre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 250px;
+}
+
+.guerre img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.guerre .legende {
+    text-align: center;
+    font-size: 13px;
+    font-style: italic;
+    color: #555;
+    margin-top: 5px;
+    line-height: 1;
+    width: 100%;
+}
+
+.photo-gorbatchev {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-gorbatchev img {
+    width: 320px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.photo-chute {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-chute img {
+    width: 320px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.photo-dissolution {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-dissolution img {
+    width: 500px;
+    height: 410px;
+    object-fit: cover;
+}
+
+.photo-monroe {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-monroe img {
+    width: 320px;
+    height: 380px;
+    object-fit: cover;
+}
+
+.photo-rencontre {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-rencontre img {
+    width: 320px;
+    height: 270px;
+    object-fit: cover;
+}
+
+.photo-cia {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-cia img {
+    width: 320px;
+    height: 460px;
+    object-fit: cover;
+}
+
+.photo-rivalité {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-rivalité img {
+    width: 320px;
+    height: 270px;
+    object-fit: cover;
+}
+
+.révolution {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 250px;
+}
+
+.ensemble-révolution {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    margin: 30px auto;
+}
+
+.révolution img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.révolution .legende {
+    text-align: center;
+    font-size: 13px;
+    font-style: italic;
+    color: #555;
+    margin-top: 5px;
+    line-height: 1;
+    width: 100%;
+}
+
+.photo-condor {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-condor img {
+    width: 320px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.photo-carte {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-carte img {
+    width: 320px;
+    height: 400px;
+    object-fit: cover;
+}
+
+.photo-opération {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-opération img {
+    width: 330px;
+    height: 240px;
+    object-fit: cover;
+}
+
+.legende {
+    flex-basis: 100%;
+    text-align: center;
+    font-size: 13px !important;
+    font-style: italic;
+    color: #555;
+    margin-top: -15px !important;
+    padding: 0;
+    line-height: 1;
+}
+
+
+/* PAGE CONTACT */
+
+.contact {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 35px;
+    background-color: #f3f0e9;
+    border-radius: 8px;
+}
+
+.contact h2 {
+    text-align: center;
+    color: #101d32;
+    font-size: 32px;
+}
+
+.contact p {
+    text-align: center;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact label {
+    font-weight: bold;
+    color: #101d32;
+}
+
+.contact input,
+.contact select,
+.contact textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.contact button {
+    background-color: #a52a2a;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.contact button:hover {
+    background-color: #101d32;
+}
+
+/* ICONES */
+
+
+.h4 {
+    margin-left: 40px;
+}
+.bourgeoisie {
+    margin-left: 40px;
+}
